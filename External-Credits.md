@@ -9,3 +9,4 @@
 
 ## Shaders:
 * MK Toon - https://assetstore.unity.com/packages/vfx/shaders/mk-toon-stylized-shader-178415
+* Quick outline - https://assetstore.unity.com/packages/tools/particles-effects/quick-outline-115488
